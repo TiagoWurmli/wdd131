@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temples</title>
+    <link rel="stylesheet" href="styles/filtered-temples.css" />
+    <link
+      rel="stylesheet"
+      href="styles/filtered-temples-large.css"
+      media="screen and (min-width: 480px)"
+    />
+    <script src="scripts/filtered-temples.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+        <p>Temple Album</p>
+
+        <button id="menu-button" aria-expanded="false">
+        ☰
+        </button>
+
+        <nav id="nav-menu" class="navigation">
+        <a href="#" id="home">Home</a>
+        <a href="#" id="old">Old</a>
+        <a href="#" id="new">New</a>
+        <a href="#" id="large">Large</a>
+        <a href="#" id="small">Small</a>
+        </nav>
+    </header>
+
+    <main>
+      <h1>Temples</h1>
+
+      <div class="temple-gallery"></div>
+    </main>
+
+    <footer>
+      <p>©<span id="currentyear"></span> | Tiago Ismael Wurmli | Brazil</p>
+      <p id="lastModified"></p>
+    </footer>
+  </body>
+</html>
