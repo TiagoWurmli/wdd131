@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="piF4GbboBRnqJsbCtXEv">
+    <mxGraphModel dx="1191" dy="1369" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="1100" width="190" x="340" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Logo" vertex="1">
+          <mxGeometry height="120" width="120" x="375" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Nav" vertex="1">
+          <mxGeometry height="170" width="120" x="375" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="H1" vertex="1">
+          <mxGeometry height="60" width="120" x="375" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Information" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Image" vertex="1">
+          <mxGeometry height="100" width="120" x="375" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Information" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Image" vertex="1">
+          <mxGeometry height="100" width="120" x="375" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Information" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Image" vertex="1">
+          <mxGeometry height="100" width="120" x="375" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Random Fact" vertex="1">
+          <mxGeometry height="140" width="120" x="375" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="_GozeGZEJMZ-LTn7aGhY-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Footer" vertex="1">
+          <mxGeometry height="130" width="120" x="375" y="970" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
