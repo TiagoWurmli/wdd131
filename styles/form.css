@@ -1,0 +1,133 @@
+/* Prevent adjustments of font size */
+html {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+/* Apply a natural box layout model */
+* {
+    box-sizing: border-box;
+}
+
+/*----------- BODY --------------*/
+body {
+    font-size: 16px;
+    font-family: Verdana, sans-serif;
+}
+
+/*----------- HEADER --------------*/
+header {
+    padding: .5rem 2%;
+    background-color: #ddd;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/*----------- MAIN --------------*/
+main {
+    padding: 0 2%;
+    min-height: 20rem;
+}
+
+/*----------- FORM STYLING --------------*/
+.wf1 label {
+    display: block;
+    padding-top: 1rem;
+    color: #9c2c13;
+    font-size: .9rem;
+}
+
+.wf1 div {
+    padding-top: 1rem;
+    color: #445ba9;
+    font-size: .9rem;
+}
+
+.wf1 input[type="text"],
+.wf1 input[type="date"],
+.wf1 select,
+.wf1 textarea {
+    background-color: #eee;
+    display: block;
+    border: solid 1px #999;
+    border-radius: 6px;
+    padding: .75rem;
+    color: #555;
+    width: 100%;
+    max-width: 400px;
+}
+
+.wf1 textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/*----------- RATING STARS --------------*/
+.wf1 .rating-options {
+    display: flex;
+    justify-content: space-between;
+    max-width: 400px;
+    padding-top: 0;
+    gap: .5rem;
+}
+
+.wf1 .rating-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 20%;
+    padding-top: .3rem;
+    color: #222;
+    font-size: 1rem;
+}
+
+.wf1 .rating-option input {
+    display: block;
+    margin: auto 10%;
+}
+
+/*----------- CHECKBOXES AND RADIO --------------*/
+.wf1 input[type="radio"],
+.wf1 input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/*----------- OPTIONAL TEXT --------------*/
+.wf1 .optional {
+    color: #445ba9;
+    font-size: .75rem;
+    font-style: italic;
+}
+
+/*----------- SUBMIT BUTTON --------------*/
+.wf1 input[type="submit"] {
+    border: none;
+        background-image: linear-gradient(#9c2c13, #6f200e);
+        color: #fff;
+        border-radius: 6px;
+        padding: .8rem;
+        width: 100%;
+        max-width: 400px;
+        margin: 1rem 0 2rem 0;
+        box-shadow: 1px 1px 2px #999;
+}
+
+/*----------- REQUIRED FIELDS --------------*/
+.wf1 input:required,
+.wf1 select:required {
+    border-left: solid 8px red;
+}
+
+.wf1 input:required:valid,
+.wf1 select:required:valid {
+    border-left: solid 8px green;
+}
+
+/*----------- FOOTER --------------*/
+footer {
+    background-color: #ddd;
+    padding: .5rem 2%;
+    text-align: center;
+}
