@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Neucha&family=Open+Sans&display=swap');
+
+:root {
+    --base1-color: #053B06;
+    --base2-color: #05204A;
+    --accent1-color: #84DC4B;
+    --accent2-color: #FCCB06;
+
+    --heading-font: "Neucha", sans-serif;
+    --paragraph-font: "Open Sans", Arial, sans-serif;
+}
+
+/* General */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: var(--base1-color);
+    font-family: var(--paragraph-font);
+    font-size: 16px;
+    color: var(--base2-color);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background-color: var(--base1-color);
+    padding: 20px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 130px;
+    max-width: 100%;
+    display: block;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: var(--accent1-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    color: var(--accent2-color);
+}
+
+header h1 {
+    background-color: var(--base2-color);
+    color: var(--accent2-color);
+    text-align: center;
+    font-size: 2.8em;
+    margin: 20px 0 0;
+    padding: 35px 10px;
+    border-radius: 10px;
+}
+
+/* Main */
+
+main {
+    background-color: var(--base2-color);
+    padding: 40px;
+}
+
+/* Animal Information and Images */
+
+.animals {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.animal-infos,
+.animal-images {
+    display: contents;
+}
+
+.animal-info {
+    background-color: var(--accent1-color);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.animal-info h2 {
+    color: var(--base1-color);
+    font-size: 1.8em;
+    margin-top: 0;
+}
+
+.animal-info p {
+    color: var(--base2-color);
+}
+
+.animal-info a {
+    display: inline-block;
+    background-color: var(--base2-color);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.animal-info a:hover {
+    background-color: var(--base1-color);
+    color: var(--accent2-color);
+}
+
+.animal-images figure {
+    margin: 0;
+    padding: 10px;
+    background-color: var(--accent1-color);
+    border-radius: 10px;
+}
+
+.animal-images img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px;
+}
+
+/* Random Fact */
+
+.random-fact {
+    background-color: var(--accent2-color);
+    padding: 35px;
+    margin-top: 50px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.random-fact h2 {
+    color: var(--base1-color);
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.random-fact p {
+    color: var(--base2-color);
+    font-size: 1.1em;
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--base1-color);
+    color: var(--accent1-color);
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 700px) {
+
+    header {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    header h1 {
+        order: 1;
+        font-size: 2em;
+        padding: 20px 10px;
+        margin: 0 0 20px;
+    }
+
+    .header-top {
+        order: 2;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+
+    nav li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        padding: 12px;
+        border-bottom: 1px solid var(--accent1-color);
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .animals {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Alternate information and images on mobile */
+
+    .animal-info:nth-child(1) {
+        grid-row: 1;
+    }
+
+    .animal-images figure:nth-child(1) {
+        grid-row: 2;
+    }
+
+    .animal-info:nth-child(2) {
+        grid-row: 3;
+    }
+
+    .animal-images figure:nth-child(2) {
+        grid-row: 4;
+    }
+
+    .animal-info:nth-child(3) {
+        grid-row: 5;
+    }
+
+    .animal-images figure:nth-child(3) {
+        grid-row: 6;
+    }
+
+    .animal-images img {
+        height: 220px;
+    }
+
+    .random-fact {
+        padding: 25px 15px;
+        margin-top: 30px;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+}
