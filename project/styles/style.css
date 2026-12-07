@@ -70,7 +70,6 @@ nav ul {
     display: flex;
     list-style: none;
     margin: 0;
-    padding: 0;
     gap: 1em;
     padding: 0 1em;
 }
@@ -197,6 +196,49 @@ main {
 .random-fact p {
     color: var(--base2-color);
     font-size: 1.1em;
+}
+
+/* Animal Statistics */
+.animal-statistics {
+    background-color: var(--accent1-color);
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.animal-statistics h2 {
+    color: var(--base1-color);
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.statistics-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.statistic {
+    background-color: var(--base2-color);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.statistic h3 {
+    color: var(--accent2-color);
+    font-size: 2.5em;
+    margin: 0;
+}
+
+.statistic p {
+    color: var(--accent2-color);
+    margin-bottom: 0;
+}
+
+.statistics-note {
+    font-size: 0.85em;
+    margin-bottom: 0;
 }
 
 /* Footer */
@@ -348,6 +390,15 @@ footer p {
         gap: 20px;
     }
 
+    .animal-statistics {
+        padding: 20px 15px;
+    }
+    
+    .statistics-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
     /* Alternate information and images on mobile */
 
     .animal-info:nth-child(1) {
@@ -375,7 +426,7 @@ footer p {
     }
 
     .animal-images img {
-        height: 220px;
+        height: 250px;
     }
 
     .random-fact {
@@ -390,8 +441,7 @@ footer p {
         padding: 20px;
     }
 
-    .subpage-section,
-    .personal-experience {
+    .subpage-section {
         grid-template-columns: 1fr;
         gap: 15px;
         padding: 20px;

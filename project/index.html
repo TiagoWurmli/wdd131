@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Discover three of my favorite animals: turtles, giant anteaters, and toucans. Learn about their characteristics, habitats, and interesting facts.">
     <title>My Three Favorite Animals | Home</title>
-    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/style.css">
     <script src="scripts/script.js" defer></script>
 </head>
 
@@ -102,11 +102,36 @@
 
         </section>
 
+        <section class="animal-statistics">
+            <h2>Animal Statistics</h2>
+
+            <div class="statistics-container">
+                <div class="statistic">
+                    <h3 id="turtle-count">0</h3>
+                    <p>Turtle and Tortoise Species</p>
+                </div>
+
+                <div class="statistic">
+                    <h3 id="anteater-count">0</h3>
+                    <p>Anteater Species</p>
+                </div>
+
+                <div class="statistic">
+                    <h3 id="toucan-count">0</h3>
+                    <p>Toucan Species</p>
+                </div>
+            </div>
+
+            <p class="statistics-note">
+                These numbers represent recognized species worldwide.
+            </p>
+        </section>
+
     </main>
 
     <footer>
-        <p>My Three Favorite Animals &copy; 2026 - Tiago Wurmli</p>
-        <p>WDD 131 - Dynamic Web Fundamentals</p>
+      <p>©<span id="currentyear"></span> | Tiago Ismael Wurmli | Brazil</p>
+      <p id="lastModified"></p>
     </footer>
 
 </body>
