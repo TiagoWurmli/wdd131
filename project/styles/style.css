@@ -115,11 +115,6 @@ main {
 
 /* Animal Information and Images */
 
-.animals {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
 
 .animal-infos,
 .animal-images {
@@ -133,6 +128,30 @@ main {
     text-align: center;
     display: flex;
     flex-direction: column;
+}
+
+/* Animal Information and Images */
+
+.animals {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.animal-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.animal-info {
+    background-color: var(--accent1-color);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .animal-info h2 {
@@ -162,19 +181,47 @@ main {
     color: var(--base2-color);
 }
 
-.animal-images figure {
+.animal-card figure {
     margin: 0;
     padding: 10px;
     background-color: var(--accent1-color);
     border-radius: 10px;
 }
 
-.animal-images img {
+.animal-card img {
     width: 100%;
     height: 250px;
     object-fit: cover;
     display: block;
     border-radius: 5px;
+}
+
+/* Favorite Animal Interaction */
+
+.favorite-button {
+    background-color: var(--base2-color);
+    color: var(--accent2-color);
+    border: none;
+    padding: 10px 20px;
+    margin: 0 auto 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: var(--paragraph-font);
+    font-size: 1em;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.favorite-button:hover {
+    background-color: var(--accent2-color);
+    color: var(--base2-color);
+}
+
+.favorite-message {
+    color: var(--accent2-color);
+    font-weight: bold;
+    text-align: center;
+    margin: 0 0 10px;
 }
 
 /* Random Fact */
@@ -385,11 +432,6 @@ footer p {
         padding: 20px;
     }
 
-    .animals {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
     .animal-statistics {
         padding: 20px 15px;
     }
@@ -401,33 +443,22 @@ footer p {
 
     /* Alternate information and images on mobile */
 
-    .animal-info:nth-child(1) {
-        grid-row: 1;
+    .animals {
+        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
-    .animal-images figure:nth-child(1) {
-        grid-row: 2;
+    .animal-card {
+        gap: 15px;
     }
 
-    .animal-info:nth-child(2) {
-        grid-row: 3;
+    .animal-card img {
+        height: 250px;
     }
-
-    .animal-images figure:nth-child(2) {
-        grid-row: 4;
-    }
-
-    .animal-info:nth-child(3) {
-        grid-row: 5;
-    }
-
-    .animal-images figure:nth-child(3) {
-        grid-row: 6;
-    }
-
     .animal-images img {
         height: 250px;
     }
+    
 
     .random-fact {
         padding: 25px 15px;

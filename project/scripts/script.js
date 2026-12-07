@@ -48,3 +48,22 @@ animalStatistics.forEach((animal) => {
     }
 });
 
+
+// Favorite Animal Interaction
+const favoriteButtons = document.querySelectorAll(".favorite-button");
+const favoriteMessages = document.querySelectorAll(".favorite-message");
+
+favoriteButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+        const animal = button.dataset.animal;
+
+        // Clear previous messages
+        favoriteMessages.forEach((message) => {
+            message.textContent = "";
+        });
+
+        // Display the selected favorite animal
+        const message = button.nextElementSibling;
+        message.textContent = "Your favorite animal is " + animal + "!";
+    });
+});

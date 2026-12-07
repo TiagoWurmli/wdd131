@@ -37,57 +37,83 @@
 
     <main>
 
-        <section class="animals">
+        
+<section class="animals">
 
-            <div class="animal-infos">
+    <div class="animal-card">
 
-                <article class="animal-info">
-                    <h2>Turtles</h2>
-                    <p>
-                        Turtles are reptiles known for their protective shells.
-                        They can live in different environments, including
-                        oceans, rivers, lakes, and land.
-                    </p>
-                    <a href="turtle.html">Learn More</a>
-                </article>
+        <article class="animal-info">
+            <h2>Turtles</h2>
+            <p>
+                Turtles are reptiles known for their protective shells.
+                They can live in different environments, including
+                oceans, rivers, lakes, and land.
+            </p>
+            <a href="turtle.html">Learn More</a>
+        </article>
 
-                <article class="animal-info">
-                    <h2>Giant Anteaters</h2>
-                    <p>
-                        Giant anteaters are mammals native to Central and
-                        South America. They use their long snouts and sticky
-                        tongues to feed mainly on ants and termites.
-                    </p>
-                    <a href="anteater.html">Learn More</a>
-                </article>
+        <figure>
+            <img src="images/turtle-puddle.webp"
+                alt="Turtle resting in its natural environment">
+        </figure>
 
-                <article class="animal-info">
-                    <h2>Toucans</h2>
-                    <p>
-                        Toucans are tropical birds recognized by their
-                        colorful and large bills. They live mainly in
-                        forests of Central and South America.
-                    </p>
-                    <a href="toucan.html">Learn More</a>
-                </article>
+        <button class="favorite-button" data-animal="Turtle">
+            Choose as Favorite
+        </button>
+        <p class="favorite-message" aria-live="polite"></p>
 
-            </div>
+    </div>
 
-            <div class="animal-images">
+    <div class="animal-card">
 
-                <figure>
-                    <img src="images/turtle-puddle.webp" alt="Turtle resting in its natural environment">
-                </figure>
+        <article class="animal-info">
+            <h2>Giant Anteaters</h2>
+            <p>
+                Giant anteaters are mammals native to Central and
+                South America. They use their long snouts and sticky
+                tongues to feed mainly on ants and termites.
+            </p>
+            <a href="anteater.html">Learn More</a>
+        </article>
 
-                <figure>
-                    <img src="images/anteater.webp" alt="Giant anteater walking in nature">
-                </figure>
+        <figure>
+            <img src="images/anteater.webp"
+                alt="Giant anteater walking in nature">
+        </figure>
 
-                <figure>
-                    <img src="images/toucan-tree.webp" alt="Toco toucan perched on a branch">
-                </figure>
+        <button class="favorite-button" data-animal="Giant Anteater">
+            Choose as Favorite
+        </button>
+        <p class="favorite-message" aria-live="polite"></p>
 
-            </div>
+    </div>
+
+    <div class="animal-card">
+
+        <article class="animal-info">
+            <h2>Toucans</h2>
+            <p>
+                Toucans are tropical birds recognized by their
+                colorful and large bills. They live mainly in
+                forests of Central and South America.
+            </p>
+            <a href="toucan.html">Learn More</a>
+        </article>
+
+        <figure>
+            <img src="images/toucan-tree.webp"
+                alt="Toco toucan perched on a branch">
+        </figure>
+
+        <button class="favorite-button" data-animal="Toco Toucan">
+            Choose as Favorite
+        </button>
+        <p class="favorite-message" aria-live="polite"></p>
+
+    </div>
+
+</section>
+
 
         </section>
 
