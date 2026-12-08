@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Neucha&family=Open+Sans&display=swap');
-
 :root {
     --base1-color: #053B06;
     --base2-color: #05204A;
@@ -119,15 +117,6 @@ main {
 .animal-infos,
 .animal-images {
     display: contents;
-}
-
-.animal-info {
-    background-color: var(--accent1-color);
-    padding: 25px;
-    border-radius: 10px;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
 }
 
 /* Animal Information and Images */
